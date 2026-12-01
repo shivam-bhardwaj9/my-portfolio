@@ -1,16 +1,39 @@
-# React + Vite
+# Shivam Bhardwaj | Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal portfolio website, built with React and Vite.
 
-Currently, two official plugins are available:
+🔗 **Live:** [my-portfolio-chi-beryl-97.vercel.app](https://my-portfolio-chi-beryl-97.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Responsive layout that works on mobile and desktop
+- Project showcase with links to live demos and source code
+- Animated preloader and text effects
+- SEO and performance improvements (meta tags, optimized build)
 
-## Expanding the ESLint configuration
+## 🛠️ Built With
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- JavaScript
+- CSS
+- GSAP (animations)
+- Deployed on Vercel
+
+## 🚀 Run Locally
+
+```bash
+git clone https://github.com/shivam-bhardwaj9/my-portfolio.git
+cd my-portfolio
+npm install
+npm run dev
+```
+
+Then open the local URL that Vite prints in the terminal.
+
+## 📬 Contact
+
+- LinkedIn: [Shivam Bhardwaj](https://www.linkedin.com/in/shivam-bhardwaj-a90539253)
+- Email: shivambhardwaj9910@gmail.com
