@@ -1,19 +1,10 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:61DAFB,100:339933&height=170&section=header&text=My%20Portfolio&fontSize=40&fontColor=ffffff&animation=fadeIn" alt="Portfolio banner" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=339933&center=true&vCenter=true&width=520&lines=Built+with+React+%2B+Vite;Fast%2C+responsive%2C+SEO-ready;Welcome+to+my+corner+of+the+internet" alt="Typing animation" />
-
-[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Visit_Site-339933?style=for-the-badge)](https://my-portfolio-chi-beryl-97.vercel.app)
-
-</div>
-
 ---
 
 ## 👋 What is this?
 
 The source code of my personal portfolio. It shows who I am, what I've built and how to reach me. Everything here is hand-built, with no template.
 
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Visit_Site-339933?style=for-the-badge)](https://my-portfolio-chi-beryl-97.vercel.app)
 ---
 
 ## 🧪 How it's built
